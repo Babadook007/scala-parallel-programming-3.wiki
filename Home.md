@@ -1,1 +1,1 @@
-Welcome to the scala-parallel-programming-3 wiki!
+https://www.coursera.org/learn/parprog1/home/welcome
